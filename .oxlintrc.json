@@ -566,6 +566,19 @@
         "actual/no-raw-color-variables": "off",
         "actual/theme-token-roles": "off"
       }
+    },
+    {
+      "files": ["sst.config.ts", "vpc-ipv6.ts"],
+      "globals": {
+        "$app": "readonly",
+        "$asset": "readonly",
+        "$config": "readonly",
+        "$dev": "readonly",
+        "$util": "readonly",
+        "sst": "readonly",
+        "aws": "readonly",
+        "awsnative": "readonly"
+      }
     }
   ]
 }
